@@ -1,0 +1,5 @@
+{
+  "name": "e-Gov Scholar Portal",
+  "description": "A comprehensive e-Governance platform for scholarship management, allowing administrators to manage institutions and students to apply for national scholarships with local data persistence.",
+  "requestFramePermissions": []
+}
